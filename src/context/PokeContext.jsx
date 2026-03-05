@@ -8,7 +8,7 @@ export const PokeProvider =({children}) =>{
 
 const initialState = {
 
-    score :90,
+    score :0,
      life : 3,
      pokemon : null,
      visibility : false 
